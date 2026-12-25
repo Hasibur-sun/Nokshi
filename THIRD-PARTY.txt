@@ -1,0 +1,10 @@
+Nokshi uses these open-source parts:
+
+TensorFlow.js 4.22.0 (tf.min.js), Copyright Google LLC. Apache License 2.0.
+U2-Net small model (subject-model.js), by Xuebin Qin and others. Apache License 2.0.
+  Changed for this site: only the final output is kept, weights are stored as 16-bit numbers.
+  https://github.com/xuebinqin/U-2-Net
+Apache License 2.0: see LICENSE-APACHE-2.0.txt
+
+Lettering in the logo is drawn from the Galada typeface, SIL Open Font License 1.1.
+Other fonts are loaded from Google Fonts under their own open licences.
